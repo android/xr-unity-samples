@@ -67,7 +67,7 @@ namespace AndroidXRUnitySamples
         /// <summary>
         /// The Use Hand Mesh setting.
         /// When true, use an ARMeshManager or an XRMeshSubsystem to visualize hand meshes.
-        /// When false, use an HandVisualizer to visualize hand meshes.
+        /// When false, use a HandVisualizer to visualize hand meshes.
         /// </summary>
         [SerializeField] private BoolVariable _useHandMesh;
 

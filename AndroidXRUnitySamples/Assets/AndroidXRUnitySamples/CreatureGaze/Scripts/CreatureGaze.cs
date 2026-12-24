@@ -157,7 +157,7 @@ namespace AndroidXRUnitySamples.CreatureGaze
             {
                 float aToBDist = aToB.magnitude;
 
-                // If the two creatures are on top of eachother, just pick an
+                // If the two creatures are on top of each other, just pick an
                 // arbitrary vector for depenetration.
                 if (aToBDist <= 0.0f)
                 {
@@ -181,7 +181,7 @@ namespace AndroidXRUnitySamples.CreatureGaze
             {
                 float aToPointDist = aToPoint.magnitude;
 
-                // If the creature and point are on top of eachother, just pick an
+                // If the creature and point are on top of each other, just pick an
                 // arbitrary vector for depenetration.
                 if (aToPointDist <= 0.0f)
                 {

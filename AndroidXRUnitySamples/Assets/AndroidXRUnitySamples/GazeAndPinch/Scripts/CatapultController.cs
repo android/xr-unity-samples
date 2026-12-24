@@ -31,17 +31,17 @@ namespace AndroidXRUnitySamples.GazeAndPinch
     public class CatapultController : MonoBehaviour
     {
         /// <summary>
-        /// Game object used as parent for the proectile while still attached to it.
+        /// Game object used as parent for the projectile while still attached to it.
         /// </summary>
         public Transform ProjectileSpawn;
 
         /// <summary>
-        /// Controller used for manging animations.
+        /// Controller used for managing animations.
         /// </summary>
         public Animator Animator;
 
         /// <summary>
-        /// Prefab to use to when spawning a projectile.
+        /// Prefab to use when spawning a projectile.
         /// </summary>
         public GameObject ProjectilePrefab;
 
@@ -262,7 +262,7 @@ namespace AndroidXRUnitySamples.GazeAndPinch
         {
             if (!_ready)
             {
-                Debug.LogError("Trying to launch projectile from cataput that is not ready", this);
+                Debug.LogError("Trying to launch projectile from catapult that is not ready", this);
                 return;
             }
 
