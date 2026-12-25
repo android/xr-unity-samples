@@ -46,7 +46,7 @@ namespace AndroidXRUnitySamples.TalkingObjects
         /// <summary> Left cheek suck control parameter. </summary>
         CheekSuckL = 6,
 
-        /// <summary> Right cheek puff control parameter. </summary>
+        /// <summary> Right cheek suck control parameter. </summary>
         CheekSuckR = 7,
 
         /// <summary> Bottom chin raiser control parameter. </summary>
@@ -127,22 +127,22 @@ namespace AndroidXRUnitySamples.TalkingObjects
         /// <summary> Lip right corner puller control parameter. </summary>
         LipCornerPullerR = 33,
 
-        /// <summary> Left bottom lip funnler control parameter. </summary>
+        /// <summary> Left bottom lip funneler control parameter. </summary>
         LipFunnelerLB = 34,
 
-        /// <summary> Left top lip funnler control parameter. </summary>
+        /// <summary> Left top lip funneler control parameter. </summary>
         LipFunnelerLT = 35,
 
-        /// <summary> Right bottom lip funnler control parameter. </summary>
+        /// <summary> Right bottom lip funneler control parameter. </summary>
         LipFunnelerRB = 36,
 
-        /// <summary> Right top lip funnler control parameter. </summary>
+        /// <summary> Right top lip funneler control parameter. </summary>
         LipFunnelerRT = 37,
 
         /// <summary> Left lip presser control parameter. </summary>
         LipPressorL = 38,
 
-        /// <summary> Left lip presser control parameter. </summary>
+        /// <summary> Right lip presser control parameter. </summary>
         LipPressorR = 39,
 
         /// <summary> Left lip pucker control parameter. </summary>
@@ -160,13 +160,13 @@ namespace AndroidXRUnitySamples.TalkingObjects
         /// <summary> Bottom left lip suck control parameter. </summary>
         LipSuckLB = 44,
 
-        /// <summary> Left top suck control parameter. </summary>
+        /// <summary> Left top lip suck control parameter. </summary>
         LipSuckLT = 45,
 
         /// <summary> Bottom right lip suck control parameter. </summary>
         LipSuckRB = 46,
 
-        /// <summary> Right top suck control parameter. </summary>
+        /// <summary> Right top lip suck control parameter. </summary>
         LipSuckRT = 47,
 
         /// <summary> Left lip tightener control parameter. </summary>
@@ -208,10 +208,10 @@ namespace AndroidXRUnitySamples.TalkingObjects
         /// <summary> Right upper lid raiser control parameter. </summary>
         UpperLidRaiserR = 60,
 
-        /// <summary> Upper left lip depresser control parameter. </summary>
+        /// <summary> Upper left lip raiser control parameter. </summary>
         UpperLipRaiserL = 61,
 
-        /// <summary> Upper left lip depresser control parameter. </summary>
+        /// <summary> Upper right lip raiser control parameter. </summary>
         UpperLipRaiserR = 62,
 
         /// <summary> Tongue stick out control parameter. </summary>

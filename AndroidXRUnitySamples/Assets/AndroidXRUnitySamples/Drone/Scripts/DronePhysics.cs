@@ -159,7 +159,7 @@ namespace AndroidXRUnitySamples.Drone
                 }
             }
 
-            // Keep spawn drone loocked at our spawn point.
+            // Keep spawn drone locked at our spawn point.
             if (_spawnDrone.activeSelf)
             {
                 _spawnDrone.transform.position = Camera.main.transform.position +
